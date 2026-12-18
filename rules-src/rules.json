@@ -1,0 +1,2034 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": 1,
+  "minExtensionVersion": "0.5.0",
+  "publishedAt": "2026-12-18T17:11:53.412Z",
+  "rules": {
+    "text": {
+      "trackingParams": [
+        "utm_source",
+        "utm_medium",
+        "utm_campaign",
+        "utm_term",
+        "utm_content",
+        "utm_id",
+        "fbclid",
+        "gclid",
+        "dclid",
+        "msclkid",
+        "mc_cid",
+        "mc_eid",
+        "ref",
+        "ref_src",
+        "cmpid",
+        "smid",
+        "smtyp",
+        "campaign_id",
+        "emc",
+        "instance_id",
+        "nl",
+        "nlt",
+        "regi_id",
+        "segment_id",
+        "user_id",
+        "partner",
+        "src",
+        "via",
+        "share",
+        "shareType",
+        "WT.mc_id",
+        "WT.tsrc",
+        "mod",
+        "rss",
+        "oc",
+        "smid",
+        "smtyp",
+        "gbraid",
+        "wbraid",
+        "yclid",
+        "igshid",
+        "mkt_tok",
+        "vero_id",
+        "oly_enc_id",
+        "oly_anon_id",
+        "_hsenc",
+        "_hsmi",
+        "trk",
+        "trkCampaign",
+        "spm",
+        "scm"
+      ],
+      "paywallMarkers": [
+        "subscribe to continue",
+        "subscribe to read",
+        "subscribe to unlock",
+        "subscribe to keep reading",
+        "unlock this article",
+        "unlock this story",
+        "access this article",
+        "to continue reading",
+        "continue reading with a subscription",
+        "already a subscriber",
+        "already a subscriber?",
+        "for subscribers only",
+        "subscriber-only",
+        "subscriber only",
+        "this article is for subscribers",
+        "premium content",
+        "members only",
+        "member-only",
+        "become a member",
+        "sign in to continue",
+        "log in to continue",
+        "create a free account to continue",
+        "register to continue",
+        "this content is reserved",
+        "disable your ad blocker",
+        "disable your adblocker",
+        "turn off your ad blocker",
+        "allow ads",
+        "ad blocker",
+        "bloqueur de publicités",
+        "bloqueur de publicite",
+        "désactiver votre bloqueur",
+        "desactiver votre bloqueur",
+        "abonner ou à désactiver",
+        "pour accéder à notre contenu",
+        "autoriser les publicités",
+        "blocator de reclame",
+        "dezactivează blocatorul",
+        "bloqueador de anuncios",
+        "werbeblocker",
+        "blocco annunci",
+        "advertentieblokkeerder",
+        "you have reached your limit",
+        "you’ve reached your limit",
+        "free articles remaining",
+        "pour lire la suite",
+        "pour continuer à lire",
+        "réservé aux abonnés",
+        "réservée aux abonnés",
+        "abonnez-vous",
+        "abonnez-vous pour continuer",
+        "abonné pour lire",
+        "article réservé",
+        "continuer la lecture",
+        "s'abonner gratuitement pour continuer",
+        "s'abonner pour continuer",
+        "conținut premium",
+        "abonați-vă",
+        "aboneaza-te",
+        "continuă să citești",
+        "articol rezervat",
+        "doar pentru abonați",
+        "citește cu abonament",
+        "devino abonat",
+        "ai atins limita"
+      ],
+      "strongPaywallMarkers": [
+        "subscribe to unlock this article",
+        "subscribe to unlock",
+        "subscribe to read",
+        "subscribe to continue reading",
+        "unlock this article",
+        "unlock this story",
+        "keep reading for",
+        "already a subscriber?",
+        "to continue reading",
+        "continue reading with a subscription",
+        "continue reading with unlimited access",
+        "this article is for subscribers only",
+        "pour lire la suite",
+        "pour continuer à lire",
+        "abonnez-vous pour continuer",
+        "s'abonner gratuitement pour continuer",
+        "s'abonner pour continuer",
+        "continuă să citești",
+        "abonați-vă pentru a continua",
+        "aboneaza-te pentru a continua"
+      ],
+      "offerPatterns": [
+        {
+          "source": "complete digital access",
+          "flags": ""
+        },
+        {
+          "source": "try unlimited access",
+          "flags": ""
+        },
+        {
+          "source": "cancel anytime",
+          "flags": ""
+        },
+        {
+          "source": "per month",
+          "flags": ""
+        },
+        {
+          "source": "your first (month|year)",
+          "flags": ""
+        },
+        {
+          "source": "auto-renews",
+          "flags": ""
+        },
+        {
+          "source": "unlimited access",
+          "flags": ""
+        },
+        {
+          "source": "digital access to quality",
+          "flags": ""
+        },
+        {
+          "source": "pay a year upfront",
+          "flags": ""
+        },
+        {
+          "source": "special offer",
+          "flags": ""
+        },
+        {
+          "source": "already a subscriber",
+          "flags": ""
+        },
+        {
+          "source": "déjà abonné",
+          "flags": ""
+        },
+        {
+          "source": "offre (d'abonnement|spéciale|de noël)",
+          "flags": ""
+        },
+        {
+          "source": "accès illimité",
+          "flags": ""
+        },
+        {
+          "source": "abonament",
+          "flags": ""
+        },
+        {
+          "source": "acces digital",
+          "flags": ""
+        }
+      ],
+      "errorTitleRegex": "^(429 too many requests|too many requests|access denied|your access has been blocked|access has been blocked|403 forbidden|404 not found|just a moment|attention required|security verification|client challenge|error 403|error 429|blocked|are you a robot|robot check)\\b",
+      "errorTitleIncludes": [
+        "are you a robot",
+        "robot check"
+      ],
+      "errorBodyIncludes": [
+        "unusual activity from your computer network",
+        "let us know you're not a robot",
+        "let us know you’re not a robot",
+        "your request is being blocked because our system has flagged it as suspected abusive bot traffic",
+        "suspected abusive bot traffic",
+        "your request has been blocked",
+        "enable javascript and cookies to continue",
+        "checking your browser before accessing",
+        "verify you are human",
+        "please complete the security check"
+      ],
+      "challengeIncludes": [
+        "just a moment",
+        "checking your browser",
+        "verifying your browser",
+        "attention required",
+        "security verification",
+        "enable javascript and cookies to continue",
+        "waf forbidden",
+        "pair:challenge-error-text|cf-chl"
+      ]
+    },
+    "consent": {
+      "rejectPatterns": [
+        "^(reject all( cookies)?|reject( cookies)?|refuse all( cookies)?|refuse( cookies)?|decline all( cookies)?|decline|only necessary( cookies)?|only essential( cookies)?|necessary cookies only|essential cookies only|continue without (accepting|consent)|use necessary cookies only|disagree|do not accept|no,? thanks|reject optional)$",
+        "^(tout refuser( les cookies)?|refuser tout( les cookies)?|refuser( les cookies)?|refuser et poursuivre|continuer sans accepter|uniquement les( cookies)? nécessaires|nécessaires uniquement|je refuse|ne pas accepter)$",
+        "^(refuz( toate| tot| cookie-urile)?|refuză( toate| tot)?( cookie-urile)?|doar( cookie-urile)? necesare|numai necesare|continuă fără acceptare|continuați fără acceptare|nu accept( cookie-urile)?|respinge( tot)?)$"
+      ],
+      "acceptPatterns": [
+        "^(accept all( cookies)?|accept( cookies)?|agree|allow all|i agree|got it|ok|accept & continue|accept & close|accept and close|accept all & close|accept & proceed)$",
+        "^(j'accepte|tout accepter|accepter|accepter et poursuivre|accepter les cookies|accepter & fermer|accepter et fermer|accepter & continuer|accepter et continuer)$",
+        "^(acceptă tot( cookie-urile)?|acceptă|sunt de acord|de acord|permite tot|acceptă și închide|acceptă & închide|accept și închide)$"
+      ],
+      "managePatterns": [
+        "^(manage( options| settings| preferences)?|cookie settings|settings|preferences|personnaliser|paramétrer|gérer|setări|preferințe|personalizează|configurează)$"
+      ],
+      "cmpRoots": [
+        "#onetrust-banner-sdk",
+        "#onetrust-consent-sdk",
+        "#didomi-host",
+        "#didomi-popup",
+        "#CybotCookiebotDialog",
+        "#qc-cmp2-container",
+        ".qc-cmp2-container",
+        "#usercentrics-root",
+        "#usercentrics-cmp-ui",
+        ".fc-consent-root",
+        "#truste-consent-track",
+        "[id^=\"sp_message_container\"]",
+        "iframe[id^=\"sp_message_iframe\"]",
+        "[class*=\"cookie-consent\" i]",
+        "[id*=\"cookie-consent\" i]",
+        "[class*=\"consent-banner\" i]",
+        "[id*=\"consent-banner\" i]",
+        "[class*=\"cookie-banner\" i]",
+        "[id*=\"cookie-banner\" i]",
+        "[aria-label*=\"cookie\" i]",
+        "[aria-label*=\"consent\" i]"
+      ],
+      "providerRegex": "(sourcepoint|onetrust|cookiebot|didomi|quantcast|usercentrics|trustarc|privacy-mgmt|consensu|sp-prod|cdn\\.privacy)",
+      "wordsRegex": "(cookie|consent|consimț|consimt|consentement|gdpr|privacy|confidențial|confidential)"
+    },
+    "adblock": {
+      "wallRegex": "bloqueur.{0,25}(publicit|pub\\b)|d[ée]sactiv.{0,30}bloqueur|bloqueur de publicit[ée]s?|publicit[ée]s?.{0,60}(abonner|d[ée]sactiv)|abonner.{0,20}(ou|et).{0,20}d[ée]sactiv|pour acc[ée]der [àa] (notre|nos) contenu|autoriser les publicit[ée]s?|autorisez les publicit[ée]s?|accepter les publicit[ée]s?|nous avons d[ée]tect[ée] un bloqueur|ad[\\s-]?block(er|ers|ing)?|disable.{0,25}ad[\\s-]?block|turn off.{0,25}ad[\\s-]?block|allow ads|allow advertising|support our journalism.{0,60}(ad|subscrib)|subscrib.{0,25}(or|and).{0,25}disable|(ad|content) blocker|blocator(ul)? de reclame|blocator(ul)? de publicitate|dezactiv.{0,25}blocator|permite.{0,20}reclamele|accept[ăa].{0,20}reclamele|aboneaz[ăa]-te.{0,30}dezactiv|bloqueador de anuncios|desactiv.{0,25}bloqueador|permitir anuncios|acepta(r)? (los )?anuncios|werbeblocker|adblocker|deaktiviere.{0,25}adblocker|anzeigen erlauben|werbung erlauben|blocco annunci|blocca annunci|disattiva.{0,25}ad[\\s-]?block|consenti.{0,15}annunci|bloqueador de an[úu]ncios|desativ.{0,25}bloqueador|permitir an[úu]ncios|advertentieblokkeerder|schakel.{0,25}adblocker.{0,15}uit|advertenties toestaan|blokowanie reklam|wy[łl][ąa]cz.{0,20}adblock|reklamblockerare",
+      "extraSelectors": [
+        "[class*=\"Adblock\" i]",
+        "[class*=\"ad-block\" i]",
+        "[id*=\"Adblock\" i]",
+        "[id*=\"ad-block\" i]",
+        "[class*=\"AdblockModal\" i]",
+        "[id*=\"AdblockModal\" i]",
+        "[class*=\"adblock-modal\" i]",
+        "[class*=\"adblockModal\" i]",
+        "[class*=\"AdblockModal\" i]",
+        "[id*=\"adblock-modal\" i]",
+        "[data-testid*=\"adblock\" i]",
+        "[class*=\"bloqueur\" i]",
+        "[id*=\"bloqueur\" i]",
+        "[class*=\"Bloqueur\" i]",
+        "[class*=\"pub-blocker\" i]",
+        "[class*=\"pubBlocker\" i]",
+        "[class*=\"blocage-pub\" i]",
+        "[class*=\"blocagePub\" i]",
+        "[class*=\"adblock-wall\" i]",
+        "[class*=\"wall-adblock\" i]",
+        "[class*=\"modal-adblock\" i]",
+        "[class*=\"modalAdblock\" i]",
+        "[class*=\"adblock\" i][role=\"dialog\"]",
+        "[class*=\"adblock\" i][aria-modal=\"true\"]",
+        "dialog[class*=\"adblock\" i]",
+        "dialog[class*=\"bloqu\" i]"
+      ],
+      "candidateSelector": "[role=\"dialog\"],[aria-modal=\"true\"],dialog,[class*=\"modal\" i],[class*=\"popup\" i],[class*=\"overlay\" i],[class*=\"adblock\" i],[class*=\"bloqu\" i],[class*=\"pub\" i],[class*=\"paywall\" i],[class*=\"wall\" i],[class*=\"abonn\" i],[class*=\"subscri\" i],[class*=\"regwall\" i],[id*=\"modal\" i],[id*=\"popup\" i],[id*=\"adblock\" i],[id*=\"overlay\" i]",
+      "backdropSelector": "[class*=\"backdrop\" i], [class*=\"overlay\" i], [class*=\"modal\" i], [data-testid*=\"overlay\" i], [data-testid*=\"backdrop\" i]"
+    },
+    "paywall": {
+      "markers": [
+        "subscribe to continue",
+        "subscribe to read",
+        "subscribe to unlock",
+        "subscribe to keep reading",
+        "unlock this article",
+        "unlock this story",
+        "access this article",
+        "to continue reading",
+        "continue reading with a subscription",
+        "already a subscriber",
+        "already a subscriber?",
+        "for subscribers only",
+        "subscriber-only",
+        "subscriber only",
+        "this article is for subscribers",
+        "premium content",
+        "members only",
+        "member-only",
+        "become a member",
+        "sign in to continue",
+        "log in to continue",
+        "create a free account to continue",
+        "register to continue",
+        "this content is reserved",
+        "disable your ad blocker",
+        "disable your adblocker",
+        "turn off your ad blocker",
+        "allow ads",
+        "ad blocker",
+        "bloqueur de publicités",
+        "bloqueur de publicite",
+        "désactiver votre bloqueur",
+        "desactiver votre bloqueur",
+        "abonner ou à désactiver",
+        "pour accéder à notre contenu",
+        "autoriser les publicités",
+        "blocator de reclame",
+        "dezactivează blocatorul",
+        "bloqueador de anuncios",
+        "werbeblocker",
+        "blocco annunci",
+        "advertentieblokkeerder",
+        "you have reached your limit",
+        "you’ve reached your limit",
+        "free articles remaining",
+        "pour lire la suite",
+        "pour continuer à lire",
+        "réservé aux abonnés",
+        "réservée aux abonnés",
+        "abonnez-vous",
+        "abonnez-vous pour continuer",
+        "abonné pour lire",
+        "article réservé",
+        "continuer la lecture",
+        "s'abonner gratuitement pour continuer",
+        "s'abonner pour continuer",
+        "conținut premium",
+        "abonați-vă",
+        "aboneaza-te",
+        "continuă să citești",
+        "articol rezervat",
+        "doar pentru abonați",
+        "citește cu abonament",
+        "devino abonat",
+        "ai atins limita"
+      ],
+      "genericSelectors": [
+        "#gateway-content",
+        "#gateway",
+        "[data-testid=\"paywall\"]",
+        "[data-testid=\"inline-message\"]",
+        "[data-testid*=\"paywall\" i]",
+        "[data-component=\"paywall\"]",
+        "[class*=\"paywall\" i]",
+        "[id*=\"paywall\" i]",
+        "[class*=\"meteredContent\" i]",
+        "[class*=\"subscriber-only\" i]",
+        "[class*=\"subscription-wall\" i]",
+        "[class*=\"article-gate\" i]",
+        "[class*=\"regwall\" i]",
+        "[class*=\"reg-wall\" i]"
+      ],
+      "siteRules": [
+        {
+          "hosts": [
+            "nytimes.com"
+          ],
+          "selectors": [
+            "#gateway-content",
+            "[data-testid=\"inline-message\"]",
+            "[data-testid=\"paywall\"]",
+            "[class*=\"css-mcm29f\"]"
+          ]
+        },
+        {
+          "hosts": [
+            "washingtonpost.com"
+          ],
+          "selectors": [
+            "[data-testid=\"paywall\"]",
+            "[data-testid*=\"paywall\" i]",
+            "[class*=\"paywall\" i]",
+            "#paywall"
+          ]
+        },
+        {
+          "hosts": [
+            "wsj.com"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[data-testid*=\"paywall\" i]",
+            ".wsj-paywall"
+          ]
+        },
+        {
+          "hosts": [
+            "bloomberg.com"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[data-testid*=\"paywall\" i]",
+            "#paywall"
+          ]
+        },
+        {
+          "hosts": [
+            "ft.com"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[data-component*=\"paywall\" i]",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "economist.com"
+          ],
+          "selectors": [
+            "[data-component*=\"paywall\" i]",
+            "[class*=\"paywall\" i]",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "medium.com"
+          ],
+          "selectors": [
+            "[data-testid=\"paywall\"]",
+            ".meteredContent",
+            "[class*=\"paywall\" i]",
+            "[class*=\"metered\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "substack.com"
+          ],
+          "selectors": [
+            ".paywall",
+            "[class*=\"paywall\" i]",
+            ".subscription-benefits",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "lemonde.fr"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"abonné\" i]",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "lefigaro.fr"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"premium\" i]",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "leparisien.fr"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"abonne\" i]",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "lesechos.fr"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"abonne\" i]",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "mediapart.fr"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"abonne\" i]",
+            "[data-testid*=\"paywall\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "adevarul.ro"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"premium\" i]",
+            "[class*=\"abonat\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "zf.ro"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"premium\" i]",
+            "[class*=\"abonat\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "profit.ro"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"premium\" i]",
+            "[class*=\"abonat\" i]"
+          ]
+        },
+        {
+          "hosts": [
+            "snoop.ro"
+          ],
+          "selectors": [
+            "[class*=\"paywall\" i]",
+            "[class*=\"premium\" i]",
+            "[class*=\"abonat\" i]"
+          ]
+        }
+      ],
+      "likelyArticlePathRegex": "\\/20\\d\\d\\/|\\/article\\/|\\/content\\/[0-9a-f-]{20,}|\\/news\\/articles\\/|\\/p\\/[a-z0-9-]{15,}|[a-z0-9-]{45,}",
+      "articlePathRegex": "\\/(\\d{4}|article|news|story|actualite|stiri|economie|culture|sport)\\/",
+      "blockedIframeRegex": "captcha-delivery\\.com|datadome|px-captcha|perimeterx|challenges\\.cloudflare\\.com|geo\\.captcha|hcaptcha\\.com|recaptcha",
+      "blockedIncludes": [
+        "client challenge",
+        "just a moment",
+        "checking your browser",
+        "verifying your browser",
+        "attention required",
+        "security verification",
+        "access denied",
+        "access has been blocked",
+        "you have been blocked",
+        "enable javascript and cookies to continue",
+        "verify you are human",
+        "are you a robot",
+        "robot check",
+        "too many requests",
+        "request blocked"
+      ],
+      "consentWallRegex": "(cookie|consent|consimț|consentement)",
+      "paywallClassRegex": "(^|\\s)(paywall|premium|subscriber|regwall|reg-wall)(\\s|$)"
+    },
+    "register": {
+      "defaultSignupTexts": [
+        "sign up",
+        "signup",
+        "create account",
+        "create a free account",
+        "register",
+        "join",
+        "join for free",
+        "get started",
+        "s'inscrire",
+        "inscription",
+        "créer un compte",
+        "je m’inscris",
+        "je m'inscris",
+        "înregistrează-te",
+        "înregistrare",
+        "creează cont",
+        "cont nou",
+        "înscrie-te"
+      ],
+      "defaultLoginTexts": [
+        "sign in",
+        "log in",
+        "login",
+        "se connecter",
+        "connexion",
+        "autentificare",
+        "intră în cont"
+      ],
+      "verifyPromptRegex": "(verify|confirm|activat|validate|check your (email|inbox)|check your email|we sent|am trimis|vérifiez|confirmez|valider|verifică|confirmă|code|kod|otp)",
+      "successRegex": "(welcome|account (is )?ready|account created|successfully|bienvenue|compte créé|cont creat|bine ai venit|mulțumim|thank you for (registering|signing up))",
+      "gateRegex": "(create a free account|register to continue|sign in to continue|log in to continue|registration|register|sign up|create account|înregistrează|creează cont|cont nou|inscription|s'inscrire|créer un compte|se connecter|connexion|free articles remaining|reached your limit|ai atins limita)",
+      "providerMap": {
+        "auto": [
+          "mailtm",
+          "guerrilla",
+          "mailgw"
+        ],
+        "mailtm": [
+          "mailtm"
+        ],
+        "guerrilla": [
+          "guerrilla"
+        ],
+        "mailgw": [
+          "mailgw"
+        ]
+      }
+    },
+    "resolver": {
+      "hiddenDeadlineMs": 30000,
+      "sourceTrust": {
+        "page-dom": 0.96,
+        "chrome": 0.9,
+        "googlebot": 0.9,
+        "bingbot": 0.88,
+        "facebook": 0.87,
+        "twitter": 0.86,
+        "amp": 0.84,
+        "reader-proxy": 0.82,
+        "translate": 0.8,
+        "wayback": 0.8,
+        "archive.today": 0.77,
+        "tab:chrome": 0.9,
+        "tab:googlebot": 0.9,
+        "tab:bingbot": 0.88,
+        "tab:facebook": 0.87,
+        "tab:twitter": 0.86,
+        "tab:archive": 0.8,
+        "cache": 0.95,
+        "daemon": 0.92
+      },
+      "userAgents": {
+        "chrome": "Node.js/22",
+        "googlebot": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+        "bingbot": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "facebook": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+        "twitter": "Twitterbot/1.0"
+      },
+      "hiddenVariants": [
+        [
+          "chrome",
+          "chrome",
+          ""
+        ],
+        [
+          "googlebot",
+          "googlebot",
+          "https://www.google.com/"
+        ],
+        [
+          "facebook",
+          "facebook",
+          "https://www.facebook.com/"
+        ]
+      ]
+    },
+    "recipes": [
+      {
+        "id": "medium",
+        "label": "Medium",
+        "hosts": [
+          "medium.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": "https://medium.com/m/signin?operation=register&redirect=https%3A%2F%2Fmedium.com%2F",
+        "loginUrl": "https://medium.com/m/signin?operation=login&redirect=https%3A%2F%2Fmedium.com%2F",
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Get started"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Get started"
+        ],
+        "notes": "Cont gratuit Medium; unele articole member-only rămân restricționate."
+      },
+      {
+        "id": "substack",
+        "label": "Substack (free subscription)",
+        "hosts": [
+          "substack.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": true,
+        "newsletter": true,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Subscribe",
+          "Abonnez-vous",
+          "Abonează-te"
+        ],
+        "signupLinkText": [
+          "Subscribe",
+          "Abonnez-vous",
+          "Abonează-te"
+        ],
+        "notes": "Abonare gratuită pe publicație; nu deblochează postările plătite."
+      },
+      {
+        "id": "lacroix",
+        "label": "La Croix",
+        "hosts": [
+          "la-croix.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "S'inscrire",
+          "Créer un compte",
+          "Inscription",
+          "Je m'inscris"
+        ],
+        "signupLinkText": [
+          "Je crée un compte",
+          "Créer un compte",
+          "S'inscrire",
+          "Inscription",
+          "Je m'inscris"
+        ],
+        "notes": "Cont gratuit pentru articole metered.",
+        "loginLinkText": [
+          "Se connecter",
+          "Connexion"
+        ]
+      },
+      {
+        "id": "leparisien",
+        "label": "Le Parisien",
+        "hosts": [
+          "leparisien.fr"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "S'inscrire",
+          "Créer un compte",
+          "Inscription",
+          "Créer mon compte"
+        ],
+        "signupLinkText": [
+          "S'inscrire",
+          "Créer un compte",
+          "Inscription",
+          "Créer mon compte"
+        ],
+        "notes": "Cont gratuit / metered; nu deblochează articolele premium.",
+        "loginLinkText": [
+          "Se connecter",
+          "Connexion"
+        ]
+      },
+      {
+        "id": "adevarul",
+        "label": "Adevărul",
+        "hosts": [
+          "adevarul.ro"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Înregistrează-te",
+          "Creează cont",
+          "Cont nou",
+          "Înscrie-te"
+        ],
+        "signupLinkText": [
+          "Înregistrează-te",
+          "Creează cont",
+          "Cont nou",
+          "Înscrie-te"
+        ],
+        "notes": "Cont gratuit pentru metering.",
+        "loginLinkText": [
+          "Autentificare",
+          "Intră în cont",
+          "Conectare"
+        ]
+      },
+      {
+        "id": "libertatea",
+        "label": "Libertatea",
+        "hosts": [
+          "libertatea.ro"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Înregistrează-te",
+          "Creează cont",
+          "Cont nou",
+          "Înscrie-te"
+        ],
+        "signupLinkText": [
+          "Înregistrează-te",
+          "Creează cont",
+          "Cont nou",
+          "Înscrie-te"
+        ],
+        "notes": "Cont gratuit pentru metering.",
+        "loginLinkText": [
+          "Autentificare",
+          "Intră în cont",
+          "Conectare"
+        ]
+      },
+      {
+        "id": "gandul",
+        "label": "Gândul",
+        "hosts": [
+          "gandul.ro"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Înregistrează-te",
+          "Creează cont",
+          "Cont nou",
+          "Înscrie-te"
+        ],
+        "signupLinkText": [
+          "Înregistrează-te",
+          "Creează cont",
+          "Cont nou",
+          "Înscrie-te"
+        ],
+        "notes": "Cont gratuit pentru metering.",
+        "loginLinkText": [
+          "Autentificare",
+          "Intră în cont",
+          "Conectare"
+        ]
+      },
+      {
+        "id": "hotnews",
+        "label": "HotNews.ro",
+        "hosts": [
+          "hotnews.ro"
+        ],
+        "registrationUnlocks": false,
+        "metered": false,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "notes": "În general liber; nu forțăm cont."
+      },
+      {
+        "id": "quora",
+        "label": "Quora",
+        "hosts": [
+          "quora.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Sign up with email"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Sign up with email"
+        ],
+        "notes": "Registration wall global."
+      },
+      {
+        "id": "scribd",
+        "label": "Scribd",
+        "hosts": [
+          "scribd.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Join now",
+          "Start reading"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Join now",
+          "Start reading"
+        ],
+        "notes": "Registration wall pentru documente; unele cer abonament."
+      },
+      {
+        "id": "researchgate",
+        "label": "ResearchGate",
+        "hosts": [
+          "researchgate.net"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Join for free",
+          "Sign up",
+          "Create account"
+        ],
+        "signupLinkText": [
+          "Join for free",
+          "Sign up",
+          "Create account"
+        ],
+        "notes": "Registration wall academic; unele instituții pot cere verificare suplimentară."
+      },
+      {
+        "id": "academia",
+        "label": "Academia.edu",
+        "hosts": [
+          "academia.edu"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Join for free",
+          "Create account"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Join for free",
+          "Create account"
+        ],
+        "notes": "Registration wall academic."
+      },
+      {
+        "id": "nationalgeographic",
+        "label": "National Geographic",
+        "hosts": [
+          "nationalgeographic.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Join",
+          "Register"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Join",
+          "Register"
+        ],
+        "notes": "Metered / registration wall global."
+      },
+      {
+        "id": "wired",
+        "label": "Wired",
+        "hosts": [
+          "wired.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "notes": "Metered global."
+      },
+      {
+        "id": "businessinsider",
+        "label": "Business Insider",
+        "hosts": [
+          "businessinsider.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Register",
+          "Continue with email"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Register",
+          "Continue with email"
+        ],
+        "notes": "Metered / registration wall global."
+      },
+      {
+        "id": "latimes",
+        "label": "Los Angeles Times",
+        "hosts": [
+          "latimes.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Register",
+          "Create a free account"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Register",
+          "Create a free account"
+        ],
+        "notes": "Metered global."
+      },
+      {
+        "id": "seattletimes",
+        "label": "The Seattle Times",
+        "hosts": [
+          "seattletimes.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "notes": "Metered global."
+      },
+      {
+        "id": "sfchronicle",
+        "label": "San Francisco Chronicle",
+        "hosts": [
+          "sfchronicle.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "notes": "Metered global; unele articole premium rămân blocate."
+      },
+      {
+        "id": "chicagotribune",
+        "label": "Chicago Tribune",
+        "hosts": [
+          "chicagotribune.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Register"
+        ],
+        "notes": "Metered global."
+      },
+      {
+        "id": "thehindu",
+        "label": "The Hindu",
+        "hosts": [
+          "thehindu.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Create account",
+          "Register",
+          "Subscribe"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Create account",
+          "Register",
+          "Subscribe"
+        ],
+        "notes": "Metered / registration wall global."
+      },
+      {
+        "id": "scmp",
+        "label": "South China Morning Post",
+        "hosts": [
+          "scmp.com"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "notes": "Registration / metered global; unele articole premium rămân blocate."
+      },
+      {
+        "id": "smh",
+        "label": "The Sydney Morning Herald",
+        "hosts": [
+          "smh.com.au"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "notes": "Registration wall / metered Australia."
+      },
+      {
+        "id": "theage",
+        "label": "The Age",
+        "hosts": [
+          "theage.com.au"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "notes": "Registration wall / metered Australia."
+      },
+      {
+        "id": "nzherald",
+        "label": "The New Zealand Herald",
+        "hosts": [
+          "nzherald.co.nz"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "notes": "Registration wall / metered NZ."
+      },
+      {
+        "id": "telegraph",
+        "label": "The Telegraph (UK)",
+        "hosts": [
+          "telegraph.co.uk"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "notes": "Registration wall / metered UK; Premium rămâne plătit."
+      },
+      {
+        "id": "independent",
+        "label": "The Independent (UK)",
+        "hosts": [
+          "independent.co.uk"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "notes": "Unele conținuturi cer cont gratuit; multe articole sunt libere."
+      },
+      {
+        "id": "standard",
+        "label": "Evening Standard (UK)",
+        "hosts": [
+          "standard.co.uk"
+        ],
+        "registrationUnlocks": true,
+        "metered": true,
+        "passwordOptional": false,
+        "signupUrl": null,
+        "loginUrl": null,
+        "signupText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "signupLinkText": [
+          "Sign up",
+          "Register",
+          "Create account",
+          "Join"
+        ],
+        "notes": "În general liber; recipe experimental."
+      },
+      {
+        "id": "thetimes",
+        "label": "The Times (UK)",
+        "hosts": [
+          "thetimes.co.uk",
+          "thetimes.com"
+        ],
+        "registrationUnlocks": false,
+        "metered": false,
+        "passwordOptional": false,
+        "notes": "Paywall plătit; auto-registrarea nu deblochează."
+      },
+      {
+        "id": "ft",
+        "label": "Financial Times",
+        "hosts": [
+          "ft.com"
+        ],
+        "registrationUnlocks": false,
+        "metered": false,
+        "passwordOptional": false,
+        "notes": "Paywall plătit; auto-registrarea nu deblochează."
+      },
+      {
+        "id": "economist",
+        "label": "The Economist",
+        "hosts": [
+          "economist.com"
+        ],
+        "registrationUnlocks": false,
+        "metered": false,
+        "passwordOptional": false,
+        "notes": "Paywall plătit; auto-registrarea nu deblochează."
+      },
+      {
+        "id": "ouestfrance",
+        "label": "Ouest-France",
+        "hosts": [
+          "ouest-france.fr"
+        ],
+        "registrationUnlocks": false,
+        "metered": true,
+        "passwordOptional": false,
+        "notes": "Metering pe dispozitiv / adblock wall; auto-registrarea nu este folosită, se încearcă rotirea dispozitivului."
+      },
+      {
+        "id": "lanouvellerepublique",
+        "label": "La Nouvelle République",
+        "hosts": [
+          "lanouvellerepublique.fr"
+        ],
+        "registrationUnlocks": false,
+        "metered": true,
+        "passwordOptional": false,
+        "notes": "Metering pe dispozitiv / adblock wall; auto-registrarea nu este folosită, se încearcă rotirea dispozitivului."
+      }
+    ],
+    "sites": {
+      "version": 1,
+      "updated": "2026-12-18",
+      "note": "Lista de țintă pentru testare. Include site-uri populare și paywall-uri / cookie gate-uri considerate dificile. Nu este un ranking oficial de trafic.",
+      "groups": [
+        {
+          "id": "international",
+          "label": "Internațional (10)",
+          "sites": [
+            {
+              "name": "The New York Times",
+              "hosts": [
+                "nytimes.com"
+              ],
+              "home": "https://www.nytimes.com/",
+              "paywall": "metered + hard",
+              "priority": "high",
+              "notes": "CMP agresiv, metering, gateway-content și paywall server-side pe unele articole."
+            },
+            {
+              "name": "The Washington Post",
+              "hosts": [
+                "washingtonpost.com"
+              ],
+              "home": "https://www.washingtonpost.com/",
+              "paywall": "metered + hard",
+              "priority": "high",
+              "notes": "Paywall injectat client-side, metering și ediții pentru abonați."
+            },
+            {
+              "name": "The Wall Street Journal",
+              "hosts": [
+                "wsj.com"
+              ],
+              "home": "https://www.wsj.com/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Unul dintre cele mai dure paywall-uri; bun test pentru arhive și cloaking."
+            },
+            {
+              "name": "Bloomberg",
+              "hosts": [
+                "bloomberg.com"
+              ],
+              "home": "https://www.bloomberg.com/",
+              "paywall": "metered + hard",
+              "priority": "high",
+              "notes": "Metering, WAF și conținut dificil de obținut fără sesiune."
+            },
+            {
+              "name": "Financial Times",
+              "hosts": [
+                "ft.com"
+              ],
+              "home": "https://www.ft.com/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Paywall server-side și CMP; test important pentru arhive."
+            },
+            {
+              "name": "The Economist",
+              "hosts": [
+                "economist.com"
+              ],
+              "home": "https://www.economist.com/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Paywall dur, metering și ediții încărcate condiționat."
+            },
+            {
+              "name": "The Atlantic",
+              "hosts": [
+                "theatlantic.com"
+              ],
+              "home": "https://www.theatlantic.com/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Metering și paywall client-side; caz bun pentru extragere din DOM."
+            },
+            {
+              "name": "Nature",
+              "hosts": [
+                "nature.com"
+              ],
+              "home": "https://www.nature.com/",
+              "paywall": "hard (știință)",
+              "priority": "high",
+              "notes": "Articole științifice cu acces restricționat; test pentru abstract/full text."
+            },
+            {
+              "name": "Medium",
+              "hosts": [
+                "medium.com"
+              ],
+              "home": "https://medium.com/",
+              "paywall": "metered + member-only",
+              "priority": "high",
+              "notes": "Paywall per articol/publicație; necesită reguli pentru domenii custom și medium.com."
+            },
+            {
+              "name": "Substack",
+              "hosts": [
+                "substack.com"
+              ],
+              "home": "https://substack.com/",
+              "paywall": "per newsletter",
+              "priority": "high",
+              "notes": "Paywall-uri pe publicații Substack și domenii custom; conținutul variază mult."
+            }
+          ]
+        },
+        {
+          "id": "french",
+          "label": "Franța (10)",
+          "sites": [
+            {
+              "name": "Le Monde",
+              "hosts": [
+                "lemonde.fr"
+              ],
+              "home": "https://www.lemonde.fr/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Paywall dur, CMP și ediții pentru abonați."
+            },
+            {
+              "name": "Le Figaro",
+              "hosts": [
+                "lefigaro.fr"
+              ],
+              "home": "https://www.lefigaro.fr/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Paywall și metering; bun test pentru cookie gate în franceză."
+            },
+            {
+              "name": "Le Parisien",
+              "hosts": [
+                "leparisien.fr"
+              ],
+              "home": "https://www.leparisien.fr/",
+              "paywall": "metered + hard",
+              "priority": "high",
+              "notes": "Metering și paywall; conținut parțial disponibil în DOM."
+            },
+            {
+              "name": "Les Échos",
+              "hosts": [
+                "lesechos.fr"
+              ],
+              "home": "https://www.lesechos.fr/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Paywall dur, publicație financiară."
+            },
+            {
+              "name": "Libération",
+              "hosts": [
+                "liberation.fr"
+              ],
+              "home": "https://www.liberation.fr/",
+              "paywall": "metered + hard",
+              "priority": "medium",
+              "notes": "Metering, CMP și paywall pe o parte din articole."
+            },
+            {
+              "name": "L'Équipe",
+              "hosts": [
+                "lequipe.fr"
+              ],
+              "home": "https://www.lequipe.fr/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Sport, metering și conținut video/text."
+            },
+            {
+              "name": "Ouest-France",
+              "hosts": [
+                "ouest-france.fr"
+              ],
+              "home": "https://www.ouest-france.fr/",
+              "paywall": "hard + metered",
+              "priority": "high",
+              "notes": "Cel mai mare regional francez; paywall și ediții abonate."
+            },
+            {
+              "name": "La Croix",
+              "hosts": [
+                "la-croix.com"
+              ],
+              "home": "https://www.la-croix.com/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Metering și CMP; conținut parțial."
+            },
+            {
+              "name": "Mediapart",
+              "hosts": [
+                "mediapart.fr"
+              ],
+              "home": "https://www.mediapart.fr/",
+              "paywall": "hard (abonament)",
+              "priority": "high",
+              "notes": "Publicație 100% abonament; test sever pentru auth/arhive."
+            },
+            {
+              "name": "Le Nouvel Obs",
+              "hosts": [
+                "nouvelobs.com"
+              ],
+              "home": "https://www.nouvelobs.com/",
+              "paywall": "metered + hard",
+              "priority": "medium",
+              "notes": "Metering, paywall și CMP."
+            }
+          ]
+        },
+        {
+          "id": "romanian",
+          "label": "România (10)",
+          "sites": [
+            {
+              "name": "HotNews.ro",
+              "hosts": [
+                "hotnews.ro"
+              ],
+              "home": "https://hotnews.ro/",
+              "paywall": "free + metered",
+              "priority": "medium",
+              "notes": "Știri generale; bun control pentru a nu declanșa pe pagini gratuite."
+            },
+            {
+              "name": "Digi24",
+              "hosts": [
+                "digi24.ro"
+              ],
+              "home": "https://www.digi24.ro/",
+              "paywall": "free",
+              "priority": "low",
+              "notes": "Majoritar liber; util ca test anti-fals-pozitiv."
+            },
+            {
+              "name": "Adevărul",
+              "hosts": [
+                "adevarul.ro"
+              ],
+              "home": "https://adevarul.ro/",
+              "paywall": "metered + hard",
+              "priority": "high",
+              "notes": "Paywall și CMP; conținut parțial."
+            },
+            {
+              "name": "Libertatea",
+              "hosts": [
+                "libertatea.ro"
+              ],
+              "home": "https://www.libertatea.ro/",
+              "paywall": "metered",
+              "priority": "high",
+              "notes": "Metering și paywall pe o parte din articole."
+            },
+            {
+              "name": "Gândul",
+              "hosts": [
+                "gandul.ro"
+              ],
+              "home": "https://www.gandul.ro/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Metering, CMP și conținut parțial."
+            },
+            {
+              "name": "Ziarul Financiar",
+              "hosts": [
+                "zf.ro"
+              ],
+              "home": "https://www.zf.ro/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Publicație financiară cu abonament; test important."
+            },
+            {
+              "name": "Profit.ro",
+              "hosts": [
+                "profit.ro"
+              ],
+              "home": "https://www.profit.ro/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Paywall dur; test pentru arhive și auth."
+            },
+            {
+              "name": "Economica.net",
+              "hosts": [
+                "economica.net"
+              ],
+              "home": "https://www.economica.net/",
+              "paywall": "metered + hard",
+              "priority": "medium",
+              "notes": "Metering și paywall pe articole premium."
+            },
+            {
+              "name": "Recorder",
+              "hosts": [
+                "recorder.ro"
+              ],
+              "home": "https://recorder.ro/",
+              "paywall": "member / donation",
+              "priority": "high",
+              "notes": "Conținut de membru și video; test pentru gate-uri non-standard."
+            },
+            {
+              "name": "Snoop",
+              "hosts": [
+                "snoop.ro"
+              ],
+              "home": "https://snoop.ro/",
+              "paywall": "hard",
+              "priority": "high",
+              "notes": "Paywall dur; test sever."
+            }
+          ]
+        },
+        {
+          "id": "bonus",
+          "label": "Bonus / cazuri speciale",
+          "sites": [
+            {
+              "name": "New York Post",
+              "hosts": [
+                "nypost.com"
+              ],
+              "home": "https://nypost.com/",
+              "paywall": "free",
+              "priority": "low",
+              "notes": "Menționat de utilizator; în general liber, util ca anti-fals-pozitiv."
+            },
+            {
+              "name": "Wired",
+              "hosts": [
+                "wired.com"
+              ],
+              "home": "https://www.wired.com/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Metering și CMP."
+            },
+            {
+              "name": "Scientific American",
+              "hosts": [
+                "scientificamerican.com"
+              ],
+              "home": "https://www.scientificamerican.com/",
+              "paywall": "metered + hard",
+              "priority": "medium",
+              "notes": "Știință, metering."
+            },
+            {
+              "name": "Le Point",
+              "hosts": [
+                "lepoint.fr"
+              ],
+              "home": "https://www.lepoint.fr/",
+              "paywall": "metered + hard",
+              "priority": "medium",
+              "notes": "Francez, paywall."
+            },
+            {
+              "name": "L'Express",
+              "hosts": [
+                "lexpress.fr"
+              ],
+              "home": "https://www.lexpress.fr/",
+              "paywall": "metered + hard",
+              "priority": "medium",
+              "notes": "Francez, metering."
+            },
+            {
+              "name": "PressOne",
+              "hosts": [
+                "pressone.ro"
+              ],
+              "home": "https://pressone.ro/",
+              "paywall": "member / donation",
+              "priority": "medium",
+              "notes": "Românesc, conținut de membru."
+            },
+            {
+              "name": "Republica",
+              "hosts": [
+                "republica.ro"
+              ],
+              "home": "https://republica.ro/",
+              "paywall": "member / donation",
+              "priority": "medium",
+              "notes": "Românesc, membership."
+            },
+            {
+              "name": "Newsweek Romania",
+              "hosts": [
+                "newsweek.ro"
+              ],
+              "home": "https://newsweek.ro/",
+              "paywall": "metered",
+              "priority": "low",
+              "notes": "Românesc, paywall parțial."
+            },
+            {
+              "name": "La Nouvelle République",
+              "hosts": [
+                "lanouvellerepublique.fr"
+              ],
+              "home": "https://www.lanouvellerepublique.fr/",
+              "paywall": "adblock wall + abonament",
+              "priority": "high",
+              "notes": "Wall de tip bloqueur de publicitate / abonament; adăugat în lista țintă pentru testarea hider-ului."
+            }
+          ]
+        },
+        {
+          "id": "registration-global-uk",
+          "label": "Auto-registrare — global & UK (experimental)",
+          "sites": [
+            {
+              "name": "Quora",
+              "hosts": [
+                "quora.com"
+              ],
+              "home": "https://www.quora.com/",
+              "paywall": "registration wall",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "Scribd",
+              "hosts": [
+                "scribd.com"
+              ],
+              "home": "https://www.scribd.com/",
+              "paywall": "registration wall",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "ResearchGate",
+              "hosts": [
+                "researchgate.net"
+              ],
+              "home": "https://www.researchgate.net/",
+              "paywall": "registration wall",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "Academia.edu",
+              "hosts": [
+                "academia.edu"
+              ],
+              "home": "https://www.academia.edu/",
+              "paywall": "registration wall",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "National Geographic",
+              "hosts": [
+                "nationalgeographic.com"
+              ],
+              "home": "https://www.nationalgeographic.com/",
+              "paywall": "metered / registration",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "Business Insider",
+              "hosts": [
+                "businessinsider.com"
+              ],
+              "home": "https://www.businessinsider.com/",
+              "paywall": "metered / registration",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "Los Angeles Times",
+              "hosts": [
+                "latimes.com"
+              ],
+              "home": "https://www.latimes.com/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "The Seattle Times",
+              "hosts": [
+                "seattletimes.com"
+              ],
+              "home": "https://www.seattletimes.com/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "San Francisco Chronicle",
+              "hosts": [
+                "sfchronicle.com"
+              ],
+              "home": "https://www.sfchronicle.com/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "Chicago Tribune",
+              "hosts": [
+                "chicagotribune.com"
+              ],
+              "home": "https://www.chicagotribune.com/",
+              "paywall": "metered",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "The Hindu",
+              "hosts": [
+                "thehindu.com"
+              ],
+              "home": "https://www.thehindu.com/",
+              "paywall": "metered / registration",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "South China Morning Post",
+              "hosts": [
+                "scmp.com"
+              ],
+              "home": "https://www.scmp.com/",
+              "paywall": "registration / metered",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (global); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "The Sydney Morning Herald",
+              "hosts": [
+                "smh.com.au"
+              ],
+              "home": "https://www.smh.com.au/",
+              "paywall": "metered / registration",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (australia); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "The Age",
+              "hosts": [
+                "theage.com.au"
+              ],
+              "home": "https://www.theage.com.au/",
+              "paywall": "metered / registration",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (australia); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "The New Zealand Herald",
+              "hosts": [
+                "nzherald.co.nz"
+              ],
+              "home": "https://www.nzherald.co.nz/",
+              "paywall": "metered / registration",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (new zealand); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "The Telegraph",
+              "hosts": [
+                "telegraph.co.uk"
+              ],
+              "home": "https://www.telegraph.co.uk/",
+              "paywall": "registration wall / metered",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (uk); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "The Independent",
+              "hosts": [
+                "independent.co.uk"
+              ],
+              "home": "https://www.independent.co.uk/",
+              "paywall": "registration / free",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (uk); experimental — selectori generați, pot necesita ajustări."
+            },
+            {
+              "name": "Evening Standard",
+              "hosts": [
+                "standard.co.uk"
+              ],
+              "home": "https://www.standard.co.uk/",
+              "paywall": "registration / free",
+              "priority": "medium",
+              "notes": "Rețetă auto-registrare (uk); experimental — selectori generați, pot necesita ajustări."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
