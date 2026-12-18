@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "rulesVersion": 1,
+  "rulesVersion": 2,
   "minExtensionVersion": "0.5.0",
-  "publishedAt": "2026-12-18T17:11:53.412Z",
+  "publishedAt": "2026-12-18T17:18:27.091Z",
   "rules": {
     "text": {
       "trackingParams": [
