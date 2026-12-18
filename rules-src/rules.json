@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 1,
-  "rulesVersion": 2,
-  "minExtensionVersion": "0.5.0",
-  "publishedAt": "2026-12-18T17:18:27.091Z",
+  "schemaVersion": 2,
+  "rulesVersion": 3,
+  "minExtensionVersion": "0.6.0",
+  "publishedAt": "2026-12-18T19:39:35.854Z",
   "rules": {
     "text": {
       "trackingParams": [
@@ -771,6 +771,108 @@
         "loginLinkText": [
           "Se connecter",
           "Connexion"
+        ],
+        "flow": [
+          {
+            "type": "open",
+            "url": "${job.url}"
+          },
+          {
+            "type": "clickText",
+            "texts": [
+              "Se connecter",
+              "Connexion"
+            ],
+            "optional": true,
+            "isLogin": true
+          },
+          {
+            "type": "waitMs",
+            "ms": 3200
+          },
+          {
+            "type": "clickText",
+            "texts": [
+              "Je crée un compte"
+            ],
+            "optional": false
+          },
+          {
+            "type": "waitMs",
+            "ms": 2600
+          },
+          {
+            "type": "fillForm",
+            "fields": {
+              "email": "${account.email}",
+              "password": "${account.password}",
+              "passwordConfirm": "${account.password}",
+              "firstName": "Bwp",
+              "lastName": "User",
+              "username": "${account.username}"
+            }
+          },
+          {
+            "type": "solveCaptcha",
+            "required": false
+          },
+          {
+            "type": "submit",
+            "texts": [
+              "Je crée mon compte"
+            ]
+          },
+          {
+            "type": "waitOutcome",
+            "verifyRegex": "${register.verifyPromptRegex}",
+            "successRegex": "${register.successRegex}",
+            "timeoutMs": 14000
+          },
+          {
+            "type": "if",
+            "condition": {
+              "fact": "outcome",
+              "equals": "verify"
+            },
+            "then": [
+              {
+                "type": "waitEmail",
+                "timeoutMs": 180000,
+                "pollMs": 4000
+              },
+              {
+                "type": "if",
+                "condition": {
+                  "fact": "email.hasCode",
+                  "truthy": true
+                },
+                "then": [
+                  {
+                    "type": "fillCode",
+                    "code": "${email.code}"
+                  }
+                ],
+                "else": [
+                  {
+                    "type": "openLink",
+                    "url": "${email.link}",
+                    "clickTexts": [
+                      "Confirmer",
+                      "Valider",
+                      "Verify"
+                    ],
+                    "afterClickMs": 2500
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "loginIfNeeded"
+          },
+          {
+            "type": "checkArticle"
+          }
         ]
       },
       {
@@ -2029,6 +2131,444 @@
           ]
         }
       ]
+    },
+    "engine": {
+      "pipeline": [
+        {
+          "id": "daemon-pre",
+          "type": "daemonResolve",
+          "when": {
+            "all": [
+              {
+                "fact": "daemonAlways",
+                "equals": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "registration-pre",
+          "type": "registrationFlow",
+          "when": {
+            "all": [
+              {
+                "fact": "gateRegistration",
+                "equals": true
+              },
+              {
+                "fact": "registrationRecipeExists",
+                "equals": true
+              },
+              {
+                "fact": "autoRegisterEnabled",
+                "equals": true
+              },
+              {
+                "fact": "hasFullArticle",
+                "equals": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "page-dom",
+          "type": "htmlExtract",
+          "when": {
+            "fact": "inputHtml",
+            "truthy": true
+          },
+          "source": {
+            "from": "input.html",
+            "url": "input.url",
+            "trust": "page-dom"
+          },
+          "stopIf": "highConfidence"
+        },
+        {
+          "id": "direct-fetch",
+          "type": "httpFetch",
+          "urls": [
+            "input.url",
+            "lookup[0]"
+          ],
+          "credentials": "include",
+          "timeoutMs": 15000,
+          "trust": "chrome",
+          "stopIf": "highConfidence"
+        },
+        {
+          "id": "amp",
+          "type": "ampHtml",
+          "baseUrl": "lookup[0]",
+          "timeoutMs": 12000,
+          "trust": "amp",
+          "stopIf": "highConfidence"
+        },
+        {
+          "id": "reader-proxies",
+          "type": "readerProxyGroup",
+          "providers": [
+            "jina",
+            "googleTranslate"
+          ],
+          "timeoutMs": 28000,
+          "stopIf": "highConfidence"
+        },
+        {
+          "id": "wayback",
+          "type": "wayback",
+          "maxSnapshots": 5,
+          "timeoutMs": 18000,
+          "trust": "wayback",
+          "stopIf": "highConfidence"
+        },
+        {
+          "id": "archive-today",
+          "type": "archiveToday",
+          "maxMirrors": 2,
+          "maxSnapshots": 3,
+          "timeoutMs": 18000,
+          "useHiddenTabWhenBlocked": true,
+          "skipOn404": true,
+          "trust": "archive.today",
+          "stopIf": "highConfidence"
+        },
+        {
+          "id": "hidden-tabs",
+          "type": "hiddenTabGroup",
+          "deadlineMs": 30000,
+          "perVariantTimeoutMs": 12000,
+          "trustPrefix": "tab",
+          "stopIf": "highConfidence"
+        },
+        {
+          "id": "device-rotate",
+          "type": "rotateDevice",
+          "when": {
+            "all": [
+              {
+                "fact": "hasFullArticle",
+                "equals": false
+              },
+              {
+                "fact": "meteredContext",
+                "equals": true
+              },
+              {
+                "fact": "deviceAttempted",
+                "equals": false
+              },
+              {
+                "fact": "registrationAttempted",
+                "equals": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "registration",
+          "type": "registrationFlow",
+          "when": {
+            "all": [
+              {
+                "fact": "hasFullArticle",
+                "equals": false
+              },
+              {
+                "fact": "registrationRecipeExists",
+                "equals": true
+              },
+              {
+                "fact": "autoRegisterEnabled",
+                "equals": true
+              },
+              {
+                "fact": "registrationAttempted",
+                "equals": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "daemon-fallback",
+          "type": "daemonResolve",
+          "when": {
+            "all": [
+              {
+                "fact": "hasFullArticle",
+                "equals": false
+              },
+              {
+                "fact": "daemonEnabled",
+                "equals": true
+              },
+              {
+                "fact": "daemonAlways",
+                "equals": false
+              }
+            ]
+          }
+        }
+      ],
+      "scoring": {
+        "weights": {
+          "length": 0.38,
+          "title": 0.34,
+          "trust": 0.28
+        },
+        "lengthSaturation": 3500,
+        "defaultTitleScore": 0.55,
+        "markerPenaltyPerHit": 0.075,
+        "markerPenaltyMax": 0.42,
+        "lockedPenalty": 0.14,
+        "shortLength": 450,
+        "shortPenalty": 0.28,
+        "bonuses": [
+          {
+            "minLength": 1400,
+            "bonus": 0.04
+          },
+          {
+            "minLength": 3000,
+            "bonus": 0.04
+          }
+        ]
+      },
+      "acceptance": {
+        "full": {
+          "minLength": 1200,
+          "minScore": 0.5,
+          "forbidStrongPaywall": true,
+          "forbidOffer": true
+        },
+        "usable": {
+          "minLength": 300,
+          "minScore": 0.3,
+          "rejectMarkersBelowLength": 1200,
+          "forbidStrongPaywall": true,
+          "forbidOffer": true
+        },
+        "highConfidence": [
+          {
+            "minScore": 0.82,
+            "minLength": 1600,
+            "maxMarkers": 1,
+            "forbidStrongPaywall": false,
+            "forbidOffer": false
+          },
+          {
+            "minScore": 0.65,
+            "minLength": 5000,
+            "maxMarkers": 2,
+            "forbidStrongPaywall": true,
+            "forbidOffer": true
+          },
+          {
+            "minScore": 0.5,
+            "minLength": 15000,
+            "maxMarkers": 5,
+            "forbidStrongPaywall": true,
+            "forbidOffer": true
+          }
+        ]
+      },
+      "providers": {
+        "reader": [
+          {
+            "id": "jina",
+            "type": "readerProxy",
+            "urls": [
+              "https://r.jina.ai/{canonicalUrl}",
+              "https://r.jina.ai/{originalUrl}"
+            ],
+            "format": "auto",
+            "trust": "reader-proxy"
+          },
+          {
+            "id": "googleTranslate",
+            "type": "translateProxy",
+            "urlTemplate": "https://{hostDash}.translate.goog{path}{queryPrefix}_x_tr_sl=auto&_x_tr_tl={targetLang}&_x_tr_hl=en",
+            "targetLang": "en",
+            "format": "html",
+            "trust": "translate"
+          }
+        ],
+        "wayback": {
+          "availability": "https://archive.org/wayback/available?url={encodedUrl}",
+          "cdx": "https://web.archive.org/cdx/search/cdx?url={encodedUrl}&output=json&fl=timestamp,original&filter=statuscode:200&filter=mimetype:text/html&limit=12&from={fromYear}",
+          "snapshot": "https://web.archive.org/web/{timestamp}id_/{url}",
+          "maxSnapshots": 5
+        },
+        "archiveToday": {
+          "mirrors": [
+            "archive.ph"
+          ],
+          "newestPath": "/newest/{url}",
+          "maxMirrors": 2
+        }
+      },
+      "metering": {
+        "reasonRegex": "(free articles remaining|reached your limit|you’ve reached your limit|ai atins limita|metered|registration|sign in to continue|log in to continue|create a free account|register to continue)"
+      },
+      "registration": {},
+      "deviceEmulation": {
+        "cookieName": "bwp_device",
+        "clearDataTypes": [
+          "cookies",
+          "localStorage",
+          "indexedDB",
+          "cacheStorage",
+          "serviceWorkers",
+          "fileSystems"
+        ],
+        "screens": [
+          {
+            "width": 1366,
+            "height": 768,
+            "dpr": 1
+          },
+          {
+            "width": 1440,
+            "height": 900,
+            "dpr": 2
+          },
+          {
+            "width": 1536,
+            "height": 864,
+            "dpr": 1.25
+          },
+          {
+            "width": 1600,
+            "height": 900,
+            "dpr": 1
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "dpr": 1
+          },
+          {
+            "width": 1280,
+            "height": 800,
+            "dpr": 2
+          },
+          {
+            "width": 1512,
+            "height": 982,
+            "dpr": 2
+          },
+          {
+            "width": 2560,
+            "height": 1440,
+            "dpr": 1
+          }
+        ],
+        "locales": [
+          [
+            "en-US",
+            "en"
+          ],
+          [
+            "en-GB",
+            "en"
+          ],
+          [
+            "fr-FR",
+            "fr"
+          ],
+          [
+            "ro-RO",
+            "ro"
+          ],
+          [
+            "de-DE",
+            "de"
+          ],
+          [
+            "es-ES",
+            "es"
+          ]
+        ],
+        "gpuProfiles": [
+          [
+            "Google Inc. (Apple)",
+            "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+          ],
+          [
+            "Google Inc. (Apple)",
+            "ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)"
+          ],
+          [
+            "Google Inc. (Apple)",
+            "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)"
+          ],
+          [
+            "Intel Inc.",
+            "ANGLE (Intel, Intel(R) Iris(TM) Plus Graphics 640 Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          ],
+          [
+            "Google Inc. (NVIDIA)",
+            "ANGLE (NVIDIA, NVIDIA GeForce GTX 1650 Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          ],
+          [
+            "Google Inc. (AMD)",
+            "ANGLE (AMD, AMD Radeon RX 5600 OEM Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          ],
+          [
+            "Google Inc. (Intel)",
+            "ANGLE (Intel, Intel(R) UHD Graphics 630 Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          ]
+        ],
+        "cores": [
+          4,
+          6,
+          8,
+          10,
+          12,
+          16
+        ],
+        "memory": [
+          4,
+          8
+        ],
+        "touchPoints": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "archiving": {
+        "wayback": true,
+        "onlyFull": true
+      }
     }
-  }
+  },
+  "keyId": "dutz-rules-2026-01",
+  "requires": [
+    "stage:htmlExtract",
+    "stage:httpFetch",
+    "stage:ampHtml",
+    "stage:readerProxyGroup",
+    "stage:wayback",
+    "stage:archiveToday",
+    "stage:hiddenTabGroup",
+    "stage:rotateDevice",
+    "stage:registrationFlow",
+    "stage:daemonResolve",
+    "step:open",
+    "step:clickText",
+    "step:waitMs",
+    "step:fillForm",
+    "step:solveCaptcha",
+    "step:submit",
+    "step:waitOutcome",
+    "step:waitEmail",
+    "step:openLink",
+    "step:fillCode",
+    "step:if",
+    "step:loginIfNeeded",
+    "step:checkArticle",
+    "step:retry"
+  ]
 }
