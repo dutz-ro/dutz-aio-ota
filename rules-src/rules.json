@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "rulesVersion": 4,
+  "rulesVersion": 5,
   "minExtensionVersion": "0.6.0",
-  "publishedAt": "2026-12-18T19:47:51.995Z",
+  "publishedAt": "2026-12-19T07:19:29.242Z",
   "rules": {
     "text": {
       "trackingParams": [
@@ -408,8 +408,7 @@
           "selectors": [
             "#gateway-content",
             "[data-testid=\"inline-message\"]",
-            "[data-testid=\"paywall\"]",
-            "[class*=\"css-mcm29f\"]"
+            "[data-testid=\"paywall\"]"
           ]
         },
         {
